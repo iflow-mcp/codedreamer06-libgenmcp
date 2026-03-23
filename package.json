@@ -1,11 +1,11 @@
 {
-  "name": "book-downloader-mcp-server",
+  "name": "@iflow-mcp/codedreamer06-libgenmcp",
   "version": "1.0.0",
   "description": "MCP server to search and download books using Anna's Archive API",
   "main": "index.js",
   "type": "module",
   "bin": {
-    "book-downloader-mcp-server-cli": "index.js"
+    "iflow-mcp_codedreamer06-libgenmcp": "index.js"
   },
   "scripts": {
     "start": "node index.js",
